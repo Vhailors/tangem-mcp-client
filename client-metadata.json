@@ -5,7 +5,7 @@
   "https://psaux.nullreference.io/callback"
  ],
  "token_endpoint_auth_method": "private_key_jwt",
- "token_endpoint_auth_signing_alg": "RS256",
+ "token_endpoint_auth_signing_alg": "ES256",
  "grant_types": [
   "client_credentials",
   "authorization_code",
@@ -18,10 +18,11 @@
  "jwks": {
   "keys": [
    {
-    "kty": "RSA",
-    "n": "tBTqZSZzlPSEKDx6l7GAV7Ni3fNCLcbXQ2DkkZTZne3yrvSM0NbqjzoYt-SCw3kPMzsPffY3Q6MEB6Hfl-fc5lOr7bHVFGzn12ZxtRX1jg3kG1jLAIT-FYJrCdRVa9dTdKPaOSB3LYrQ5aYfnWuvoECxizEdW085rccfeR5OsFgNQ8k84ix1DI9B2DRCJMLntGvBP7ytJ71xaRJ-urvfZcTMPF02-rgWUr8XQgs75KaJgSfucW_Epxigw9CqTsW-mcD7PioEy7nnaNKjMwqM8opH91LMmmtaXGAJUJEjsE8N6T6DNGT_Yn6I48fzUyF1eUeSCxvvGIA6g774h8eUUw",
-    "e": "AQAB",
-    "kid": "cimd-1"
+    "kty": "EC",
+    "crv": "P-256",
+    "x": "998LtAB_HqCXG58gVmAUaKaVAW4faZBQZI80aYk-C3A",
+    "y": "ZJ5oNYZOTne6fV8UWS6a817bwbKKW4yiBrXZ2bVLBdA",
+    "kid": "ec-1"
    }
   ]
  }
