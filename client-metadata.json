@@ -1,0 +1,26 @@
+{
+ "client_name": "Tangem MCP Integration Toolkit",
+ "redirect_uris": [
+  "https://psaux.nullreference.io/callback"
+ ],
+ "token_endpoint_auth_method": "private_key_jwt",
+ "grant_types": [
+  "client_credentials",
+  "authorization_code",
+  "refresh_token",
+  "urn:ietf:params:oauth:grant-type:token-exchange"
+ ],
+ "response_types": [
+  "code"
+ ],
+ "jwks": {
+  "keys": [
+   {
+    "kty": "EC",
+    "crv": "P-256",
+    "x": "txzX3IQrsO1BhDKsUH2UHadS-oOJtpQd8q4eX_pjmXA",
+    "y": "u5vviBB1RvzzaGdmzKboVIcIcqLsbjb5bDY6ZQ9rv-g"
+   }
+  ]
+ }
+}
