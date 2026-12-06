@@ -4,7 +4,7 @@
  "redirect_uris": [
   "https://psaux.nullreference.io/callback"
  ],
- "token_endpoint_auth_method": "private_key_jwt",
+ "token_endpoint_auth_method": "none",
  "grant_types": [
   "client_credentials",
   "authorization_code",
@@ -13,6 +13,5 @@
  ],
  "response_types": [
   "code"
- ],
- "jwks_uri": "https://vhailors.github.io/tangem-mcp-client/jwks.json"
+ ]
 }
