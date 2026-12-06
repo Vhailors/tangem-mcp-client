@@ -1,9 +1,11 @@
 {
+ "client_id": "https://raw.githubusercontent.com/Vhailors/tangem-mcp-client/main/client-metadata.json",
  "client_name": "Tangem MCP Integration Toolkit",
  "redirect_uris": [
   "https://psaux.nullreference.io/callback"
  ],
  "token_endpoint_auth_method": "private_key_jwt",
+ "token_endpoint_auth_signing_alg": "ES256",
  "grant_types": [
   "client_credentials",
   "authorization_code",
@@ -18,8 +20,8 @@
    {
     "kty": "EC",
     "crv": "P-256",
-    "x": "txzX3IQrsO1BhDKsUH2UHadS-oOJtpQd8q4eX_pjmXA",
-    "y": "u5vviBB1RvzzaGdmzKboVIcIcqLsbjb5bDY6ZQ9rv-g"
+    "x": "F48lenz8jphPyuUVSYX0w8mP_Ziby7pTedC2R0FUSAs",
+    "y": "A-7Jw9tpmJVCTBNmoQ3QTD8g3VknjJ6TZ5kLHXhCdk8"
    }
   ]
  }
