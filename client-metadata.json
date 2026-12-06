@@ -1,11 +1,11 @@
 {
- "client_id": "https://raw.githubusercontent.com/Vhailors/tangem-mcp-client/main/client-metadata.json",
+ "client_id": "https://vhailors.github.io/tangem-mcp-client/client-metadata.json",
  "client_name": "Tangem MCP Integration Toolkit",
  "redirect_uris": [
   "https://psaux.nullreference.io/callback"
  ],
  "token_endpoint_auth_method": "private_key_jwt",
- "token_endpoint_auth_signing_alg": "ES256",
+ "token_endpoint_auth_signing_alg": "RS256",
  "grant_types": [
   "client_credentials",
   "authorization_code",
@@ -18,10 +18,10 @@
  "jwks": {
   "keys": [
    {
-    "kty": "EC",
-    "crv": "P-256",
-    "x": "F48lenz8jphPyuUVSYX0w8mP_Ziby7pTedC2R0FUSAs",
-    "y": "A-7Jw9tpmJVCTBNmoQ3QTD8g3VknjJ6TZ5kLHXhCdk8"
+    "kty": "RSA",
+    "n": "tBTqZSZzlPSEKDx6l7GAV7Ni3fNCLcbXQ2DkkZTZne3yrvSM0NbqjzoYt-SCw3kPMzsPffY3Q6MEB6Hfl-fc5lOr7bHVFGzn12ZxtRX1jg3kG1jLAIT-FYJrCdRVa9dTdKPaOSB3LYrQ5aYfnWuvoECxizEdW085rccfeR5OsFgNQ8k84ix1DI9B2DRCJMLntGvBP7ytJ71xaRJ-urvfZcTMPF02-rgWUr8XQgs75KaJgSfucW_Epxigw9CqTsW-mcD7PioEy7nnaNKjMwqM8opH91LMmmtaXGAJUJEjsE8N6T6DNGT_Yn6I48fzUyF1eUeSCxvvGIA6g774h8eUUw",
+    "e": "AQAB",
+    "kid": "cimd-1"
    }
   ]
  }
